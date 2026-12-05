@@ -112,6 +112,11 @@ secure-cicd-pipeline/
 └── secrets-example.txt          # test fixture for secret-detection demos
 ```
 
+## Proof: Pipeline in Action
+
+![Security gates passing on a pull request](./docs/workflows-passed.png)
+
+
 ## Running It Locally
 
 ```bash
